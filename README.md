@@ -67,7 +67,9 @@ npm run dev
 
 | Variable            | Description          |
 | ------------------- | -------------------- |
-| `VITE_API_BASE_URL` | Backend API base URL |
+| `VITE_API_BASE_URL` | Absolute URL of an existing backend API, such as `https://api.example.com/api/admin` |
+
+The example host in `.env.example` is a placeholder. The dev server serves the frontend only; replace the example with a reachable backend before trying features that make API requests. Restart the dev server after editing `.env`.
 
 ## Scripts
 
