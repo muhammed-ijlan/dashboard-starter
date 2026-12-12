@@ -84,6 +84,10 @@ The example host in `.env.example` is a placeholder. The dev server serves the f
 | `npm run test:run`  | Run tests once                 |
 | `npm run coverage`  | Run tests with coverage report |
 
+### Coverage reports
+
+`npm run test:run` does not require a coverage provider. To use `npm run coverage`, first install `@vitest/coverage-v8` as a dev dependency at the same version as the installed `vitest` (check with `npm ls vitest`). The coverage command prints a text summary and writes an HTML report.
+
 ## Customization
 
 ### Branding
