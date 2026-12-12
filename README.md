@@ -47,7 +47,7 @@ A production-ready admin dashboard starter built with React 19, TypeScript, and 
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 24.x (recommended), 22.13+ on the 22.x line, or 20.19+ on the 20.x line. Node.js 18 is not supported by the pinned dependencies.
 - npm
 
 ### Setup
